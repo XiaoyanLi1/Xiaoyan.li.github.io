@@ -12,14 +12,6 @@ nav_order: 7
 <div class="row">
 
   <div class="col-sm-6 col-md-4 text-center mt-3">
-    <img src="/assets/img/haoliang_zhang.jpg" class="img-fluid rounded-circle z-depth-1" style="width: 150px; height: 150px; object-fit: cover;">
-    <div class="caption mt-2">
-      <strong>Haoliang Zhang, Ph.D.</strong><br>
-      Whole body control for humanoid robots
-    </div>
-  </div>
-
-  <div class="col-sm-6 col-md-4 text-center mt-3">
     <img src="/assets/img/jinghao_bai.jpg" class="img-fluid rounded-circle z-depth-1" style="width: 150px; height: 150px; object-fit: cover;">
     <div class="caption mt-2">
       <strong>Jinhao Bai, M.S.</strong><br>
@@ -36,14 +28,18 @@ nav_order: 7
   </div>
 
   <div class="col-sm-6 col-md-4 text-center mt-3">
+    <img src="/assets/img/jiaqi_liu.jpg" alt="" class="img-fluid rounded-circle z-depth-1" style="width: 150px; height: 150px; object-fit: cover;">
     <div class="caption mt-2">
-      <strong>Jiaqi Liu, M.S.</strong>
+      <strong>Jiaqi Liu, M.S.</strong><br>
+      Vision-language navigation
     </div>
   </div>
 
   <div class="col-sm-6 col-md-4 text-center mt-3">
+    <img src="/assets/img/yuxuan_zhang.jpg" alt="" class="img-fluid rounded-circle z-depth-1" style="width: 150px; height: 150px; object-fit: cover;">
     <div class="caption mt-2">
-      <strong>Yuxuan Zhang, M.S.</strong>
+      <strong>Yuxuan Zhang, M.S.</strong><br>
+      Whole body control for humanoid robots
     </div>
   </div>
 </div>
@@ -63,6 +59,6 @@ nav_order: 7
 
 ## Alumni
 
-- **Bowen Wu** (M.S. 2026): Zero Rhino (Beijing) Technology Co., Ltd.
-- **Ruize Shi** (M.S. 2026): Meituan
+- **Bowen Wu** (M.S. 2023-2026): Zero Rhino (Beijing) Technology Co., Ltd.
+- **Ruize Shi** (M.S. 2023-2026): Meituan
 - **Qian Wang** (M.S. 2022-2025): China Mobile Communications Group Co., Ltd.
